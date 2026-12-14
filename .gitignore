@@ -67,3 +67,9 @@ review.html
 # TinaCMS generated files (rebuilt by `tinacms build`)
 .tina/__generated__/
 tina/__generated__/
+
+# Cloudflare / OpenNext
+.open-next/
+.wrangler/
+.dev.vars*
+!.dev.vars.example

@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 
-// Hosting moved to Vercel (dynamic) so the TinaCMS admin route can run.
+// Hosted on Cloudflare Workers via the OpenNext adapter (was Vercel).
 // basePath stays env-driven (empty on Vercel) in case a GitHub Pages build is
 // ever run again with NEXT_PUBLIC_BASE_PATH=/leisureland.
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
@@ -51,3 +52,6 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
+// Lets `next dev` use Cloudflare bindings (images, assets) locally.
+initOpenNextCloudflareForDev();

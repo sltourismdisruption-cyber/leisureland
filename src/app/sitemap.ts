@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/seo";
 
+export const dynamic = "force-static";
+
 /**
  * XML sitemap (SEO Plan doc 09, Phase 4). Lists the real public pages in their
  * canonical trailing-slash form (matches `trailingSlash: true` and the

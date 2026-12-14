@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/seo";
 
+export const dynamic = "force-static";
+
 /**
  * robots.txt (SEO Plan doc 09, Phase 4). Allow crawling of the whole site,
  * disallow only the Tina admin route, and point crawlers at the sitemap.

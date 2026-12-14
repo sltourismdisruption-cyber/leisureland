@@ -1,0 +1,9 @@
+# Old live-site URLs -> new routes (SEO Plan doc 09). Keep as 301s.
+/dayouting       /day-outing/      301
+/dayouting/      /day-outing/      301
+/about           /our-story/       301
+/about/          /our-story/       301
+/accomodation    /accommodation/   301
+/accomodation/   /accommodation/   301
+/contact         /                 301
+/contact/        /                 301

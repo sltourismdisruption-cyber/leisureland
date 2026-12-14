@@ -18,11 +18,11 @@
   "dependencies": {
     "@opennextjs/cloudflare": "^1.21.0",
     "@phosphor-icons/react": "^2.1.10",
-    "@tinacms/cli": "^2.4.4",
+    "@tinacms/cli": "^4.0.5",
     "next": "^16.5.1",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "tinacms": "^3.9.1"
+    "tinacms": "^3.15.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
